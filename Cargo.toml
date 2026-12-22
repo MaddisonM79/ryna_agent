@@ -65,7 +65,7 @@ tempfile = "3"
 thiserror = "2"
 # The Satisfactory core's one outbound WebSocket to the API (blocking, rustls with the webpki
 # roots, which the tree already has: no OpenSSL). MIT or Apache-2.0.
-tungstenite = { version = "0.29", default-features = false, features = ["handshake", "rustls-tls-webpki-roots"] }
+tungstenite = { version = "0.30", default-features = false, features = ["handshake", "rustls-tls-webpki-roots"] }
 # Wipes a backup's data key from memory once it's used.
 zeroize = "1"
 # The Settings mod's backup zip: deflate only, through flate2 (already in the tree).
